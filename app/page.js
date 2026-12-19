@@ -6,9 +6,9 @@ const services = [
 ];
 
 const team = [
-  { name: "Profesional 01", zone: "Amaguaña", area: "Fisioterapia deportiva" },
-  { name: "Profesional 02", zone: "Sangolquí", area: "Fisioterapia geriátrica" },
-  { name: "Profesional 03", zone: "Quito", area: "Rehabilitación musculoesquelética" },
+  { name: "Esteban Pillajo", zone: "Sangolquí", area: "Fisioterapia deportiva" },
+  { name: "Lic.Jhon Toasa", zone: "Amaguaña", area: "Fisioterapia geriátrica" },
+  { name: "Karen Aucancela", zone: "Quito", area: "Rehabilitación musculoesquelética" },
 ];
 
 export default function Home() {
