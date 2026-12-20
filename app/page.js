@@ -6,7 +6,7 @@ const services = [
 ];
 
 const team = [
-  { name: "Lic. Esteban Pillajo", zone: "Sangolquí", area: "Fisioterapia deportiva" },
+  { name: "Lic. Esteban Pillajo", zone: "Sangolquí", area: "Fisioterapia deportiva", photo: "/esteban.jpg.png" },
   { name: "Lic. Jhon Toasa", zone: "Amaguaña", area: "Fisioterapia geriátrica" },
   { name: "Lic. Karen Aucancela", zone: "Quito", area: "Rehabilitación musculoesquelética" },
 ];
@@ -54,7 +54,7 @@ export default function Home() {
       <section className="team section-pad" id="equipo">
         <div className="section-head"><div><div className="section-kicker">03 — NUESTRO EQUIPO</div><h2>Profesionales cerca<br/><span>de donde estás.</span></h2></div><p>Estamos construyendo una red de fisioterapeutas para acercar la atención a distintos sectores.</p></div>
         <div className="team-grid">
-          {team.map((p, i) => <article className="profile-card" key={p.name}><div className="profile-photo"><span>KT</span><small>PERFIL DE DEMOSTRACIÓN</small></div><div className="profile-info"><div className="profile-zone">⌖ {p.zone}</div><h3>{p.name}</h3><p>{p.area}</p><span className="profile-note">Perfil de ejemplo · Próximamente</span></div></article>)}
+          {team.map((p, i) => <article className="profile-card" key={p.name}><div className="profile-photo">{p.photo ? <img src={p.photo} alt={p.name} style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }} /> : <><span>KT</span><small>PERFIL DE DEMOSTRACIÓN</small></>}<div className="profile-info"><div className="profile-zone">⌖ {p.zone}</div><h3>{p.name}</h3><p>{p.area}</p><span className="profile-note">Perfil de ejemplo · Próximamente</span></div></article>)}
         </div>
         <p className="demo-note">Los perfiles mostrados son ejemplos de diseño; todavía no representan profesionales registrados ni disponibilidad confirmada.</p>
       </section>
